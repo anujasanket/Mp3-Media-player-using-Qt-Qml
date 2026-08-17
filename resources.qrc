@@ -1,0 +1,13 @@
+<RCC>
+    <qresource prefix="/">
+        <file>icons/back.png</file>
+        <file>icons/adjust.png</file>
+        <file>icons/next.png</file>
+        <file>icons/play.png</file>
+        <file>icons/pause.png</file>
+        <file>icons/song.png</file>
+        <file>icons/abstract-3189816_1280.jpg</file>
+        <file>icons/shuffle.png</file>
+        <file>icons/volume-mute.png</file>
+    </qresource>
+</RCC>

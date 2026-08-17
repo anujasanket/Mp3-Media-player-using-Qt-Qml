@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="/qt/qml/media_player">D:/QT_classwork/media_player/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/media_player</file>
+
+  </qresource>
+</RCC>
